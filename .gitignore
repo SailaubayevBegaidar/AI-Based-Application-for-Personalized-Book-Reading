@@ -60,4 +60,25 @@ docker-compose.override.yml
 htmlcov/
 .pytest_cache/
 
+# Diploma thesis (LaTeX source and build artifacts)
 diploma_thesis
+diploma_thesis.tex
+diploma_thesis.pdf
+diploma_thesis.aux
+diploma_thesis.log
+diploma_thesis.out
+diploma_thesis.toc
+diploma_thesis.lof
+diploma_thesis.lot
+diploma_thesis.bbl
+diploma_thesis.blg
+diploma_thesis.synctex.gz
+diploma_thesis.fls
+diploma_thesis.fdb_latexmk
+*.aux
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.synctex.gz
